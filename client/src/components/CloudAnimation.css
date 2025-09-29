@@ -1,0 +1,97 @@
+.clouds-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.cloud {
+  position: absolute;
+  font-size: 60px;
+  opacity: 0.3;
+  filter: blur(2px);
+}
+
+.cloud1 {
+  top: 10%;
+  left: -10%;
+  animation: floatCloud 40s linear infinite;
+}
+
+.cloud2 {
+  top: 30%;
+  left: -15%;
+  animation: floatCloud 50s linear infinite;
+  animation-delay: 10s;
+}
+
+.cloud3 {
+  top: 50%;
+  left: -20%;
+  animation: floatCloud 45s linear infinite;
+  animation-delay: 20s;
+}
+
+@keyframes floatCloud {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(120vw);
+  }
+}
+
+/* Pixel art style clouds */
+.pixel-cloud {
+  position: absolute;
+  width: 80px;
+  height: 40px;
+  opacity: 0.2;
+}
+
+.pixel-cloud::before,
+.pixel-cloud::after {
+  content: '';
+  position: absolute;
+  background: #00ffff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.pixel-cloud::before {
+  width: 60px;
+  height: 20px;
+  top: 10px;
+  left: 10px;
+}
+
+.pixel-cloud::after {
+  width: 40px;
+  height: 30px;
+  top: 0;
+  left: 20px;
+}
+
+.pixel-cloud1 {
+  top: 15%;
+  left: -10%;
+  animation: floatCloud 35s linear infinite;
+  animation-delay: 5s;
+}
+
+.pixel-cloud2 {
+  top: 35%;
+  left: -15%;
+  animation: floatCloud 45s linear infinite;
+  animation-delay: 15s;
+}
+
+.pixel-cloud3 {
+  top: 55%;
+  left: -20%;
+  animation: floatCloud 40s linear infinite;
+  animation-delay: 25s;
+}

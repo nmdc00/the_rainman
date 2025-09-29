@@ -1,0 +1,5 @@
+#!/bin/bash
+cd "$(dirname "$0")/.."
+echo "🎮 Building The Rainman frontend..."
+cd client && npm run build
+echo "✅ Frontend built successfully! Now restart Rails server."
